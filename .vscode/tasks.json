@@ -1,0 +1,15 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "copy-to-raspi",
+            "type": "shell",
+            "command": "scp _bin-aarch64-debug/kw-i2c-tool ephay@192.168.137.254:~/app",
+            "group": {
+                "kind": "build",
+                "isDefault": false
+            },
+            "problemMatcher": ["$gcc"]
+        }
+    ]
+}

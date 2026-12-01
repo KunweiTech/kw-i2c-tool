@@ -1,0 +1,33 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "RasPI Debug",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/_bin-aarch64-debug/kw-i2c-tool",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}",
+            "environment": [],
+            "externalConsole": false,
+            "MIMode": "gdb",
+            "miDebuggerPath": "gdb-multiarch",
+            "setupCommands": [
+                {
+                    "text": "set architecture aarch64"
+                },
+                {
+                    "text": "target extended-remote 192.168.137.254:1234"
+                },
+                {
+                    "text": "set remote exec-file /home/ephay/app/kw-i2c-tool"
+                },
+                {
+                    "text": "file ${workspaceFolder}/_bin-aarch64-debug/kw-i2c-tool"
+                }
+            ],
+            "preLaunchTask": "copy-to-raspi"
+        }
+    ]
+}
